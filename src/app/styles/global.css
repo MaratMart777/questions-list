@@ -1,0 +1,11 @@
+body {
+  font-family: var(--font-family);
+  color: var(--text-primery);
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 1236px;
+  margin: 0 auto;
+  padding: 0 10px;
+}

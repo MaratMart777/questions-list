@@ -1,0 +1,22 @@
+.pageWrap {
+  display: flex;
+
+  column-gap: 20px;
+}
+
+.listWrap {
+  max-width: 804px;
+  background-color: var(--el-bg);
+  border-radius: var(--border-radius-lr);
+  padding-top: 25px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.headline {
+  font-size: var(--font-size-xxl);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 25px;
+}

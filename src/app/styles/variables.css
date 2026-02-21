@@ -1,0 +1,50 @@
+:root {
+  /* ===== ЦВЕТА ГЛОБАЛЬНЫЕ ===== */
+
+  --main-bg: #f4f4f4;
+  --el-bg: #fff;
+  --extra-bg: #5509cc;
+
+  /* ===== ЦВЕТА ТЕКСТА ===== */
+  --text-primary: #474747;
+  --text-white: #fff;
+  --text-extra: #5509cc;
+
+  /* ===== ЦВЕТА ССЫЛОК ===== */
+  --link-color: #5509cc;
+
+  /* ===== ЦВЕТА ГРАНИЦ ===== */
+  --border-color: #bababa;
+  --border-color-active: #5509cc;
+
+  /* ===== РАЗМЕРЫ ШРИФТОВ ===== */
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-xxl: 24px;
+
+  /* ===== СЕМЕЙСТВО ШРИФТОВ ===== */
+  --font-family:
+    "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* ===== ЖИРНОСТЬ ШРИФТА ===== */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+
+  /* ===== МЕЖДУСТРОЧНЫЙ ИНТЕРВАЛ ===== */
+  --line-height-tight: 1.2;
+  --line-height-base: 1.5;
+  --line-height-loose: 1.8;
+
+  /* ===== РАДИУСЫ ГРАНИЦ ===== */
+  --border-radius-th: 4px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lr: 24px;
+
+  /* ===== ТОЛЩИНА ГРАНИЦ ===== */
+  --border-width-sm: 1px;
+}

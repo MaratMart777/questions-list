@@ -1,0 +1,28 @@
+.wrapper {
+  margin-top: 24px;
+}
+
+.rating {
+  font-size: var(--line-height-tight);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--font-size-sm);
+  margin-bottom: 8px;
+}
+
+.btnWrap {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-size-base);
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+}
+
+.active {
+  border: 1px solid var(--border-color-active);
+}

@@ -1,0 +1,17 @@
+.backBtn {
+  position: relative;
+  padding-left: 25px;
+  color: var(--text-extra);
+}
+
+.backBtn::before {
+  content: "";
+  position: absolute;
+  background-image: url(../../../shared/assets/images/ArrowBack.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  top: 0;
+  left: 0;
+  height: 22px;
+  width: 22px;
+}

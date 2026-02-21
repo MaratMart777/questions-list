@@ -1,0 +1,62 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 10px;
+}
+
+.btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color-active);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pages {
+  display: flex;
+  gap: 4px;
+}
+
+.pageButton {
+  min-width: 21px;
+  height: 25px;
+  padding: 0 6px;
+  border: 1px solid var(--border-color);
+  background: none;
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: var(--font-size-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pageButton:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+  border-color: var(--border-color-active);
+  color: var(--text-primary);
+}
+
+.pageButton.active {
+  background-color: var(--extra-bg);
+  border-color: var(--border-color-active);
+  color: white;
+}
+
+.pageButton.dots {
+  border: none;
+  cursor: default;
+  color: var(--text-secondary);
+  min-width: 30px;
+}
+
+.pageButton.dots:hover {
+  background: none;
+  border: none;
+}

@@ -1,0 +1,101 @@
+.wrapper {
+  background-color: var(--el-bg);
+  box-shadow: 0px 4px 10px 0.2px rgba(0, 0, 0, 0.1);
+  margin-top: 24px;
+  border-radius: var(--border-radius-md);
+}
+
+.header {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding-right: 20px;
+}
+.header::before {
+  content: "";
+  position: absolute;
+  background-image: url(../../../shared/assets/images/Ellipse.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 20px;
+  height: 8px;
+  width: 8px;
+}
+
+.title {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+  padding-left: 40px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.opened {
+  opacity: 1;
+  padding-top: 16px;
+  max-height: 500px;
+  visibility: visible;
+}
+
+.closed {
+  opacity: 0;
+  max-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  visibility: hidden;
+}
+
+.answer {
+  padding-left: 40px;
+  padding-right: 40px;
+
+  transition: all 0.3s ease-in-out;
+}
+
+.extraInf {
+  display: flex;
+  column-gap: 40px;
+  margin-bottom: 24px;
+}
+
+.rate,
+.complexity {
+  background-color: var(--main-bg);
+  border-radius: var(--border-radius-sm);
+  padding: 6px 10px;
+}
+
+.rate span,
+.complexity span {
+  background-color: var(--extra-bg);
+  padding: 2px 4px;
+  color: var(--el-bg);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semi-bold);
+  border-radius: var(--border-radius-th);
+  margin-left: 12px;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.arrowOpen {
+  transform: rotate(180deg);
+}
+
+.arrowClosed {
+  transform: rotate(0);
+}
+
+.questionLink {
+  margin-top: 20px;
+  color: var(--link-color);
+}

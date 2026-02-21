@@ -1,0 +1,11 @@
+.questionList {
+  padding-bottom: 40px;
+}
+
+.empty {
+  width: 804px;
+}
+
+.resetButton {
+  color: var(--link-color);
+}

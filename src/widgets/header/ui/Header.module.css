@@ -1,0 +1,35 @@
+.headerWrapper {
+  background-color: var(--el-bg);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  margin-bottom: 40px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btnsWrap {
+  display: flex;
+  gap: 26px;
+}
+
+.loginBtn {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semi-bold);
+  color: var(--link-color);
+}
+
+.registrationBtn {
+  padding: 11px 28px;
+  background-color: var(--extra-bg);
+  color: var(--text-white);
+  border-radius: var(--border-radius-md);
+}
